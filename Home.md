@@ -1,5 +1,3 @@
-Welcome to the nest wiki!
-
 ## A rant on why notetaking is important
 
 I've become a fan of notetaking, usually in the form of concise bullet points.
